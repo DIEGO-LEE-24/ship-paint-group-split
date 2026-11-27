@@ -1,0 +1,8 @@
+ seed    n  bursts  n_defect  err_with  err_without  acc_with  acc_without  miss_with  miss_without  only_without_wrong  only_with_wrong  diff_lo  diff_hi
+    1 3441     620      1712        21           45    0.9939       0.9869          1             6                  33                9     0.23     1.28
+    2 3113     620      1594        33           55    0.9894       0.9823          8            11                  33               11     0.19     1.36
+    3 3448     620      1651        42           55    0.9878       0.9840          6             9                  22                9     0.02     0.76
+{'acc_with': 0.9904, 'acc_without': 0.9844} {'err_with': 96, 'err_without': 155, 'miss_with': 15, 'miss_without': 26, 'n_defect': 4957}
+1 3161 0.9882 0.9716
+2 2845 0.9832 0.9721
+3 3181 0.9812 0.9747

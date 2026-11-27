@@ -1,0 +1,7 @@
+# 원래 실행 환경(Python 3.12 · CUDA 12.4)
+pandas==2.2.3
+numpy==1.26.4
+torch==2.5.1
+torchvision==0.20.1
+scikit-learn==1.5.2
+pillow==11.0.0

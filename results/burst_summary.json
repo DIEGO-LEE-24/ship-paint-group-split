@@ -1,0 +1,13 @@
+{
+ "photos_in_index": 185421,
+ "photos_by_split": {
+  "T": 164817,
+  "V": 20604
+ },
+ "bursts_60s_same_model": 5890,
+ "mean_burst_size": 31.5,
+ "max_burst_size": 1311,
+ "share_bursts_size2plus_mixing_train_and_val": 0.425,
+ "share_val_photos_in_burst_with_train_photo": 0.932,
+ "val_burst_csv_rows": 20604
+}
